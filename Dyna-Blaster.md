@@ -9,10 +9,21 @@
 
 # 2. Overview of the gameplay
 
+## Abdullah work
+
 # 3. Game screens and flow
+
+## Yeat
 
 # 4. User Interface
 
+## Yeat
 # 5. Game Play 
-NC
+
+## Sharonne
+
 # 6. Assets
+
+## Sharonne 
+
+# 7. Game Screen Flow
