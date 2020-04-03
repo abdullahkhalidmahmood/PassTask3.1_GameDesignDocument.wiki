@@ -35,9 +35,10 @@ The basic screens of the game were shown below.
 # 4. User Interface
 
 ## Yeat
+
 # 5. Game Play 
 
-## Sharonne
+
 
 # 6. Assets
 ## Sounds
@@ -53,9 +54,18 @@ The basic screens of the game were shown below.
 * win.wav
 
 ## Images
-### Bonus
+### Bonus Items
+* bonus_bomb@2.png
+* bonus_bomb_pass@2.png	
+* bonus_brick_pass@2.png
+* bonus_detonator@2.png
+* bonus_explosion@7.png
+* bonus_extra_life@2.png
+* bonus_flames@2.png
+* bonus_speed@2.png
+* bonus_vest@2.png
 
-### Enemy
+### Enemies 
 
 ### Maps
 
