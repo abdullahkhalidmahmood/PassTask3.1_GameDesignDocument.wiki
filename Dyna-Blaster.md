@@ -64,6 +64,20 @@ In Game Play Screen,
 * Press 'Q' key to quite the game whereby in this case it will lead the user to Game Over Screen.
 * Press 'S' key to on/off the sound. (No visual indication on whether the sound is on or off).
 
+### Pause
+[[images/Pause.png]]
+In Pause Screen,
+* It shows the basic keyboard operation on the screen.
+* Click 'Esc' button to back to the game play.
+
+### Hi Score
+[[images/HighScore_1.png]]
+* Click 'Esc' back to Main Menu Screen.
+
+### Game Over
+[[images/GameOver_1.png]]
+* Type the player's name.
+* Click 'Enter' to record the player's name and score and back to the main menu screen.
 
 # 5. Game Play 
 
