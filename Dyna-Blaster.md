@@ -66,15 +66,15 @@ Game Over screen will only appear if your life point was decreased to 0. And it 
 
 ## Images
 ### Bonus Items
-* bonus_bomb@2.png
-* bonus_bomb_pass@2.png	
-* bonus_brick_pass@2.png
-* bonus_detonator@2.png
-* bonus_explosion@7.png
-* bonus_extra_life@2.png
-* bonus_flames@2.png
-* bonus_speed@2.png
-* bonus_vest@2.png
+* <div>bonus_bomb@2.png</div>
+* <div>bonus_bomb_pass@2.png</div>
+* <div>bonus_brick_pass@2.png</div>
+* <div>bonus_detonator@2.png</div>
+* <div>bonus_explosion@7.png</div>
+* <div>bonus_extra_life@2.png</div>
+* <div>bonus_flames@2.png</div>
+* <div>bonus_speed@2.png</div>
+* <div>bonus_vest@2.png</div>
 
 ### Enemies 
 * bear@3.png
