@@ -5,7 +5,7 @@
 * **Yeat Nai Cheng** - 100078269
 
 **Title of the Game: Dyna Blaster**
-[[images/dyna blaster.png]]
+
 # List of Contents
 ### [1. Team and Title Details](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#1-team-and-title-details)
 
