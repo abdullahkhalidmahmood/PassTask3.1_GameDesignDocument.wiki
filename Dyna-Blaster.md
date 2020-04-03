@@ -56,7 +56,7 @@ Hi Score will show the Top 10 players' score on the screen.
 [[images/GameOver_1.png]]
 Game Over screen will only appear if your life point was decreased to 0. And it will allows you to type your name for the score record.
 ### Game Screen Flow Diagram
-[[images\GameScreenFlowDiagram.png]]
+[[images/GameScreenFlowDiagram.png]]
 
 # 4. User Interface
 
