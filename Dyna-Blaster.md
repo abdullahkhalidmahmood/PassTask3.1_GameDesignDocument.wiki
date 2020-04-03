@@ -86,6 +86,12 @@ The basic screens of the game were shown below.
 * priest_die@5.png
 
 ### Maps
+* brick.png 
+* brick_explosion@7.png
+* brick_sparky@2.png
+* grass@2.png
+* steel.png
+* walls@10.png
 
 ### Player
 
