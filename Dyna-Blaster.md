@@ -16,6 +16,9 @@
 [[images/MainMenu.png]]
 ### Stage Level Shown Screen
 [[images/StageLevel_Stage1.png]]
+### Game Play
+[[images/GameInterface_1.png]]
+
 ## Yeat
 
 # 4. User Interface
