@@ -12,7 +12,7 @@
 ## Abdullah work
 
 # 3. Game screens and flow
-[images/MainMenu.png]
+[[images/MainMenu.png]]
 ## Yeat
 
 # 4. User Interface
