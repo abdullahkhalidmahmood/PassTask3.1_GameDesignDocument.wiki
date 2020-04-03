@@ -6,6 +6,14 @@
 
 **Title of the Game: Dyna Blaster**
 
+# List of Contents
+[1. Team and Title Details](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#1-team-and-title-details)
+[2. Overview of Gameplay](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#2-overview-of-the-gameplay)
+[3. Game Screens and Flow](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#3-game-screens-and-flow)
+[4. User Interface](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#4-user-interface)
+[5. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#5-game-play)
+[6. Assets](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#6-assets)
+
 # 2. Overview of the gameplay
 
 Dyna Blaster mainly known as Bomber man around the world, is a strategic maze game developed in Japan in 1985.  This game storyline is that somewhere far far away in a Galaxy was a planet known as the Nebula for which the stories were heard on other planets. Their use to a guy named Bomberman who day and night worked under ground making bombs in the compound, however  one day he heard a rumour that once the robots reach Nebula they turn into humans  so he planned his escape. He had only one skill and that was on how to make bombs so he utilized this skill to destroy his enemies and breaking down walls that came in his way. Once he makes it to the surface he transforms into a normal human being and is known as a runner.
