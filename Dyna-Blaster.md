@@ -13,11 +13,6 @@
 
 ### [3. Game Screens and Flow](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#3-game-screens-and-flow)
 
-### [4. User Interface](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#4-user-interface)
-
-### [5. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#5-game-play)
-
-### [6. Assets](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#6-assets)
 
 # 2. Overview of the gameplay
 
