@@ -22,7 +22,7 @@
 ### Hi Score
 [[images/HighScore_1.png]]
 ### Game Over
-[[imgaes/GameOver_1.png]]
+[[images/GameOver_1.png]]
 
 # 4. User Interface
 
