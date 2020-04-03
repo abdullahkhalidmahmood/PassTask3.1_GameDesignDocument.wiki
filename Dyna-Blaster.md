@@ -57,6 +57,8 @@ The game screen flow diagram shows how you can navigate from one game screen to 
 # 4. User Interface
 
 ## Yeat
+### Main Menu
+[[images/MainMenu.png]]
 
 # 5. Game Play 
 
