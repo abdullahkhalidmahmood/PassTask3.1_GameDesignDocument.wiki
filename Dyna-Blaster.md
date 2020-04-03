@@ -26,16 +26,22 @@ The basic screens of the game were shown below.
 
 ### Main Menu
 [[images/MainMenu.png]]
+The main menu will show the basic operation can be done by the player.
 ### Stage Level Shown Screen
 [[images/StageLevel_Stage1.png]]
+Stage level shown screen will show the current level.
 ### Game Play
 [[images/GameInterface_1.png]]
+This is the example of the gameplay screen. When the game was started, it will be looked like this.
 ### Pause
 [[images/Pause.png]]
+In case you need to pause the game, you can pause the game by clicking 'p' button on your keyboard and it will shows the pause screen.
 ### Hi Score
 [[images/HighScore_1.png]]
+Hi Score will show the Top 10 players' score on the screen.
 ### Game Over
 [[images/GameOver_1.png]]
+Game Over screen will only appear if your life point was decreased to 0. And it will allows you to type your name for the score record.
 
 # 4. User Interface
 
