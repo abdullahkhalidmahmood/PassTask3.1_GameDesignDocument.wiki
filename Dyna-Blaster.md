@@ -1,5 +1,4 @@
 # 1. Team and Title Details
-[[images/GameInterface_3_FireBuff.png]]
 ## Team members: 
 * **Abdullah Khalid** - 100064352
 * **Sharonne Chin Yin Hua** - 4331826
