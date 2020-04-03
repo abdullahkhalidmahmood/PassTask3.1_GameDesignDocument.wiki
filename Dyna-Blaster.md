@@ -132,4 +132,3 @@ The game screen flow diagram shows how you can navigate from one game screen to 
 * keyboard.png
 * start_panel.png
 
-# 7. Game Screen Flow
