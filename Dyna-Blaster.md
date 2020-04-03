@@ -14,7 +14,6 @@ Dyna Blaster mainly known as Bomber man around the world, is a strategic maze ga
 Later on, this game was transformed into many different versions with different characters such as Black bomber man who had similar features with bomberman but was performing acts such as robbing banks. Until this day, the game concept has remained same, but has updated characters and themes.The game was mainly developed by the pioneer Hudson Soft at that time and now it’s currently owned by Konami. The game has been released in different versions such as single and two player and edited over the years and has been released on numerous platforms from a PC video game to Nintendo. 
 
 # 3. Game screens and flow
-## Yeat
 There will be 6 Game Screens
 - Main Menu
 - Stage Level Shown Screen
@@ -49,7 +48,6 @@ The game screen flow diagram shows how you can navigate from one game screen to 
 
 # 4. User Interface
 
-## Yeat
 ### Main Menu
 [[images/MainMenu.png]]
 In Main Menu screen,
@@ -61,6 +59,8 @@ In Main Menu screen,
 [[images/GameInterface_1.png]]
 In Game Play Screen,
 * Use Up, Down Left Right button to control the movement of the bomberman.
+* Press 'P' key to pause the game.
+* Press spacebar to put a bomb.
 
 # 5. Game Play 
 
