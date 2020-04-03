@@ -54,8 +54,8 @@ The game screen flow diagram shows how you can navigate from one game screen to 
 [[images/MainMenu.png]]
 In main menu screen,
 * Click 'L' button or spacebar to start the game.
-Click 'H' key to check the high score which shows the top 10 scorers.
-Click 'S' key to switch on/off the sound. (There is no any indication of whether the sound was on or off.)
+* Click 'H' key to check the high score which shows the top 10 scorers.
+* Click 'S' key to switch on/off the sound. (There is no any indication of whether the sound was on or off.)
 
 # 5. Game Play 
 
