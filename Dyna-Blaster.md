@@ -98,11 +98,11 @@ Game Over screen will only appear if your life point was decreased to 0. And it 
 
 ### Maps
 * brick.png 
-* brick_explosion@7.png
-* brick_sparky@2.png
-* grass@2.png
+* <div>brick_explosion@7.png</div>
+* <div>brick_sparky@2.png</div>
+* <div>grass@2.png</div>
 * steel.png
-* walls@10.png
+* <div>walls@10.png</div>
 
 ### Player
 * <div>die@11.png</div>
@@ -112,5 +112,13 @@ Game Over screen will only appear if your life point was decreased to 0. And it 
 * <div>white@4.png</div>
 
 ### Others 
+* background.png
+* <div>bomb@4.png</div>
+* dashboard.png
+* <div>exit@2.png</div>
+* <div>explosion@29.png</div>
+* game_over.png
+* keyboard.png
+* start_panel.png
 
 # 7. Game Screen Flow
