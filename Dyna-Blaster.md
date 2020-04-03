@@ -7,17 +7,17 @@
 **Title of the Game: Dyna Blaster**
 
 # List of Contents
-## [1. Team and Title Details](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#1-team-and-title-details)
+### [1. Team and Title Details](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#1-team-and-title-details)
 
-## [2. Overview of Gameplay](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#2-overview-of-the-gameplay)
+### [2. Overview of Gameplay](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#2-overview-of-the-gameplay)
 
-## [3. Game Screens and Flow](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#3-game-screens-and-flow)
+### [3. Game Screens and Flow](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#3-game-screens-and-flow)
 
-## [4. User Interface](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#4-user-interface)
+### [4. User Interface](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#4-user-interface)
 
-## [5. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#5-game-play)
+### [5. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#5-game-play)
 
-## [6. Assets](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#6-assets)
+### [6. Assets](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#6-assets)
 
 # 2. Overview of the gameplay
 
