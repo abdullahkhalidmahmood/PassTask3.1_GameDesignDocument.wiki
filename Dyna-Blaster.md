@@ -12,10 +12,11 @@
 
 # 3. Game screens and flow
 ## Yeat
-There will be 5 Game Screens
+There will be 6 Game Screens
 - Main Menu
 - Stage Level Shown Screen
 - Game Play
+- Pause
 - Game Over
 - Hi Score
 
@@ -27,6 +28,8 @@ The basic screens of the game were shown below.
 [[images/StageLevel_Stage1.png]]
 ### Game Play
 [[images/GameInterface_1.png]]
+### Pause
+[[images/Pause.png]]
 ### Hi Score
 [[images/HighScore_1.png]]
 ### Game Over
