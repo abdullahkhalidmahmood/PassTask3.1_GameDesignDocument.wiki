@@ -8,7 +8,9 @@
 
 # 2. Overview of the gameplay
 
-## Abdullah work
+Dyna Blaster mainly known as Bomber man around the world, is a strategic maze game developed in Japan in 1985.  This game storyline is that somewhere far far away in a Galaxy was a planet known as the Nebula for which the stories were heard on other planets. Their use to a guy named Bomberman who day and night worked under ground making bombs in the compound, however  one day he heard a rumour that once the robots reach Nebula they turn into humans  so he planned his escape. He had only one skill and that was on how to make bombs so he utilized this skill to destroy his enemies and breaking down walls that came in his way. Once he makes it to the surface he transforms into a normal human being and is known as a runner.
+
+Later on, this game was transformed into many different versions with different characters such as Black bomber man who had similar features with bomberman but was performing acts such as robbing banks. Until this day, the game concept has remained same, but has updated characters and themes.The game was mainly developed by the pioneer Hudson Soft at that time and now it’s currently owned by Konami. The game has been released in different versions such as single and two player and edited over the years and has been released on numerous platforms from a PC video game to Nintendo. 
 
 # 3. Game screens and flow
 ## Yeat
