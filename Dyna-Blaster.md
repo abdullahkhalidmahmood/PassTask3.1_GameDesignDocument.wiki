@@ -12,14 +12,17 @@
 ## Abdullah work
 
 # 3. Game screens and flow
+## Yeat
 ### Main Menu
 [[images/MainMenu.png]]
 ### Stage Level Shown Screen
 [[images/StageLevel_Stage1.png]]
 ### Game Play
 [[images/GameInterface_1.png]]
-
-## Yeat
+### Hi Score
+[[images/HighScore_1.png]]
+### Game Over
+[[imgaes/GameOver_1.png]]
 
 # 4. User Interface
 
