@@ -61,6 +61,9 @@ In Game Play Screen,
 * Use Up, Down Left Right button to control the movement of the bomberman.
 * Press 'P' key to pause the game.
 * Press spacebar to put a bomb.
+* Press 'Q' key to quite the game whereby in this case it will lead the user to Game Over Screen.
+* Press 'S' key to on/off the sound. (No visual indication on whether the sound is on or off).
+
 
 # 5. Game Play 
 
