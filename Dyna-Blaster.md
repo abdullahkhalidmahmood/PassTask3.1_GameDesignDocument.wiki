@@ -14,6 +14,8 @@
 # 3. Game screens and flow
 ### Main Menu
 [[images/MainMenu.png]]
+### Stage Level Shown Screen
+[[images/StageLevel_Stage1.png]]
 ## Yeat
 
 # 4. User Interface
