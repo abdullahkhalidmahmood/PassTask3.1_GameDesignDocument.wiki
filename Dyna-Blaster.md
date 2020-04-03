@@ -43,6 +43,15 @@
 * time_out_10.wav
 * win.wav
 
-## Sharonne 
+## Images
+### Bonus
+
+### Enemy
+
+### Maps
+
+### Player
+
+### Others 
 
 # 7. Game Screen Flow
