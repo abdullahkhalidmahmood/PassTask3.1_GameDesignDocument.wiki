@@ -31,6 +31,17 @@
 ## Sharonne
 
 # 6. Assets
+## Sounds
+* bomb.wav
+* bonus.wav
+* dying.wav
+* game_over.wav
+* game_start.wav
+* gong.wav
+* hurryup.wav
+* stage_start.wav
+* time_out_10.wav
+* win.wav
 
 ## Sharonne 
 
