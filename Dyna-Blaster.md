@@ -6,13 +6,6 @@
 
 **Title of the Game: Dyna Blaster**
 
-# List of Contents
-### [1. Team and Title Details](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#1-team-and-title-details)
-
-### [2. Overview of Gameplay](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#2-overview-of-the-gameplay)
-
-### [3. Game Screens and Flow](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#3-game-screens-and-flow-1)
-
 
 # 2. Overview of the gameplay
 
