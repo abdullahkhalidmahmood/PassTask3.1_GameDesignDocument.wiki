@@ -66,6 +66,24 @@ The basic screens of the game were shown below.
 * bonus_vest@2.png
 
 ### Enemies 
+* bear@3.png
+* bear_die@5.png
+* broom@4.png
+* broom_die@7.png
+* diamond@4.png
+* diamond_die@5.png
+* drop@4.png
+* drop_die@7.png
+* droplet@4.png
+* droplet_die@5.png
+* fire@4.png
+* fire_die@7.png
+* frog@3.png
+* frog_die@7.png
+* ghost@4.png
+* ghost_die@7.png
+* priest@3.png
+* priest_die@5.png
 
 ### Maps
 
