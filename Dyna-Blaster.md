@@ -105,6 +105,11 @@ Game Over screen will only appear if your life point was decreased to 0. And it 
 * walls@10.png
 
 ### Player
+* <div>die@11.png</div>
+* <div>idle@4.png</div>
+* <div>stars@2.png</div>
+* <div>walking@16.png</div>
+* <div>white@4.png</div>
 
 ### Others 
 
