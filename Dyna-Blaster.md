@@ -121,14 +121,14 @@ Player presses on keyboard buttons to perform basic operation or move the charac
 ## Power-up Items
 |_Item_|_Name_|_Function_|
 |---|---|---|
-||Extra Bomb|Bomberman gains one extra bomb for each Bonus Bomb|
-||Bomb Pass|Bomberman can walk through the bomb|
-||Brick Pass|Bomberman can walk through the brick walls|
-||Detonator|Bomberman can detonate the bomb|
-||Explosion|Increase the range of bomb explosion|
-||Extra Life|Bomberman gains one extra life for each Extra Life bonus|
-||Speed Bonus|Bomberman can move faster|
-||Vest|Bomberman can avoid being killed by enemy when wearing the vest|
+|[[images/bonus_bomb@2.png]]|Extra Bomb|Bomberman gains one extra bomb for each Bonus Bomb|
+|[[images/bonus_bomb_pass@2.png]]|Bomb Pass|Bomberman can walk through the bomb|
+|[[images/bonus_brick_pass@2.png]]|Brick Pass|Bomberman can walk through the brick walls|
+|[[images/bonus_detonator@2.png]]|Detonator|Bomberman can detonate the bomb|
+|[[images/bonus_flames@2.png]]|Flame|Increase the range of bomb explosion|
+|[[images/bonus_extra_life@2.png]]|Extra Life|Bomberman gains one extra life for each Extra Life bonus|
+|[[images/bonus_speed@2.png]]|Speed Bonus|Bomberman can move faster|
+|[[images/bonus_vest@2.png]]|Vest|Bomberman can avoid being killed by enemy when wearing the vest|
 
 ## Rules and Challenges
 1. Player will start the game from Stage-1, 3 life are initially given in this stage.
