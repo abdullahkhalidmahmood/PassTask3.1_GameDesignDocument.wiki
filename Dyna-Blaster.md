@@ -91,7 +91,7 @@ In Game Play Screen,
 * Press spacebar to put a bomb.
 * Press 'Q' key to quite the game whereby in this case it will lead the user to Game Over Screen.
 * Press 'S' key to on/off the sound. (No visual indication on whether the sound is on or off).
-* Press '' to detonate the bomb (Provided you have taken the buff which will be shown in 5.4)
+* Press 'B' key to detonate the bomb (Provided you have taken the detonator buff which will be shown in 5.4)
 
 ## 4.3. Pause
 [[images/Pause.png]]
