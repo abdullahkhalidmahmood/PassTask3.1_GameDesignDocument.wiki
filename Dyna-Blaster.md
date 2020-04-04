@@ -86,6 +86,12 @@ Long term: Help Bomberman to escape from underground and return to the surface o
 Short term: Defeat all the enemies and advance to the next stage.
 
 ## Player Skills
+* Drop and Run
+* Tap on Keyboard
+* Strategy
+* Concentration
+* Fingers Flexibility 
+* Quick Thinking
 
 ## Game Mechanics
 
