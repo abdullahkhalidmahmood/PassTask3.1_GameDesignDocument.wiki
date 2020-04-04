@@ -121,16 +121,24 @@ Player presses on keyboard buttons to perform basic operation or move the charac
 ## Power-up Items
 |_Item_|_Name_|_Function_|
 |---|---|---|
-||Bonus Bomb|Bomberman gains one extra bomb for each Bonus Bomb|
+||Extra Bomb|Bomberman gains one extra bomb for each Bonus Bomb|
 ||Bomb Pass|Bomberman can walk through the bomb|
 ||Brick Pass|Bomberman can walk through the brick walls|
 ||Detonator|Bomberman can detonate the bomb|
-||Bonus Explosion|Increase the range of bomb explosion|
+||Explosion|Increase the range of bomb explosion|
 ||Extra Life|Bomberman gains one extra life for each Extra Life bonus|
 ||Speed Bonus|Bomberman can move faster|
 ||Vest|Bomberman can avoid being killed by enemy when wearing the vest|
 
-## Progression and Challenge 
+## Rules and Challenges
+1. Player will start the game from Stage-1, 3 life are initially given in this stage.
+2. There is time limit for each stage. The duration depends on the size of maps. Warning sound will be alerted when there is only 10 seconds left. Player is required to complete the stage within the time given, or else enemy Diamonds will be release and kill Bomberman.
+3. Player should move Bomberman around and place the bomb to kill enemies and break the brick walls. After placing the bomb, Bomberman shuld run and hide itself from the range of explosion, or else Bomberman will be killed.
+4. By breaking the brick walls, Bomberman can obtain power-up items to level up itself. Player should break the brick walls to find the exit to the next stage too.
+5. Player should defeat all the enemies in that stage to enable the exit.
+6. If player accidentally bomb the exit without killing all the enemies, more enemies will be released.
+7. The difficulty will advanced as the stages increased. The map will be bigger, the number and speed of enemies will increase. Bomberman should level up itself with power-up items to mitigate the difficulty.
+
 
 ## Losing
 There are 2 losing conditions:
