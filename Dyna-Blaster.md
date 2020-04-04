@@ -119,6 +119,16 @@ Player presses on keyboard buttons to perform basic operation or move the charac
 |12| RIGHT| Move Bomberman to the right|
 
 ## Power-up Items
+|_Item_|_Name_|_Function_|
+|---|---|---|
+||Bonus Bomb|Bomberman gains one extra bomb for each Bonus Bomb|
+||Bomb Pass|Bomberman can walk through the bomb|
+||Brick Pass|Bomberman can walk through the brick walls|
+||Detonator|Bomberman can detonate the bomb|
+||Bonus Explosion|Increase the range of bomb explosion|
+||Extra Life|Bomberman gains one extra life for each Extra Life bonus|
+||Speed Bonus|Bomberman can move faster|
+||Vest|Bomberman can avoid being killed by enemy when wearing the vest|
 
 ## Progression and Challenge 
 
