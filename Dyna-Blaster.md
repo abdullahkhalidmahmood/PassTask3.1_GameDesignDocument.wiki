@@ -2,29 +2,29 @@
 #### [1. Team and Title Details](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#1-team-and-title-details-1)
 #### [2. Overview of Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#2-overview-of-the-gameplay)
 #### [3. Game Screens and Flow](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#3-game-screens-and-flow-1)
-[3.1. Main Menu](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#31-main-menu)
-[3.2. Stage Level Shown Screen](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#32-stage-level-shown-screen)
-[3.3. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#33-game-play)
-[3.4. Pause](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#34-pause)
-[3.5. Hi Score](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#35-hi-score)
-[3.6. Game Over](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#36-game-over)
+[3.1. Main Menu](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#31-main-menu)<br/>
+[3.2. Stage Level Shown Screen](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#32-stage-level-shown-screen)<br/>
+[3.3. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#33-game-play)<br/>
+[3.4. Pause](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#34-pause)<br/>
+[3.5. Hi Score](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#35-hi-score)<br/>
+[3.6. Game Over](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#36-game-over)<br/>
 [3.7. Game Screen Flow Diagram](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#37-game-screen-flow-diagram)
 #### [4. User Interface](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#4-user-interface-1)
 [4.1. Main Menu](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#41-main-menu)
-[4.2. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#42-game-play)
-[4.3. Pause](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#43-pause)
-[4.4. Hi Score](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#44-hi-score)
-[4.5. Game Over](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#45-game-over)
+<br/>[4.2. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#42-game-play)
+<br/>[4.3. Pause](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#43-pause)
+<br/>[4.4. Hi Score](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#44-hi-score)
+<br/>[4.5. Game Over](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#45-game-over)
 #### [5. Game Play](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#5-game-play-1)
 [5.1. Goals](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#51-goals)
-[5.2. Player Skills](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#52-player-skills)
-[5.3. Game Mechanics](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#53-game-mechanics)
-[5.4. Power-up Items](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#54-power-up-items)
-[5.5. Rules and Challenges ](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#55-rules-and-challenges)
-[5.6. Losing](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#56-losing)
+<br/>[5.2. Player Skills](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#52-player-skills)
+<br/>[5.3. Game Mechanics](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#53-game-mechanics)
+<br/>[5.4. Power-up Items](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#54-power-up-items)
+<br/>[5.5. Rules and Challenges ](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#55-rules-and-challenges)
+<br/>[5.6. Losing](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#56-losing)
 #### [6. Assets](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#6-assets-1)
 [6.1. Sounds](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#61-sounds)
-[6.2. Images](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#62-images)
+<br/>[6.2. Images](https://github.com/abdullahkhalidmahmood/PassTask3.1_GameDesignDocument/wiki/Dyna-Blaster#62-images)
 
 # 1. Team and Title Details
 ## Team members
