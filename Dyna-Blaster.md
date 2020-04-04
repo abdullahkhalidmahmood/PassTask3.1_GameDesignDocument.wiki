@@ -80,8 +80,17 @@ In Pause Screen,
 * Click 'Enter' to record the player's name and score and back to the main menu screen.
 
 # 5. Game Play 
+## Goals
 
+## Player Skills
 
+## Game Mechanics
+
+## Power-up Items
+
+## Progression and Challenge 
+
+## Losing
 
 # 6. Assets
 ## Sounds
