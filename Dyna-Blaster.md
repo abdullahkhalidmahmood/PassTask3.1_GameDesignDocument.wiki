@@ -94,6 +94,19 @@ Short term: Defeat all the enemies and advance to the next stage.
 * Quick Thinking
 
 ## Game Mechanics
+Player presses on keyboard buttons to perform basic operation or move the character around in the map.
+1. ESC: Go back to the previous screen
+2. Q: Quit the game
+3. S: Turn on/off the sound
+4. H: View score board
+5. P: Pause the game
+6. L: Start the game
+7. SPACE: Place bomb
+8. B: Detonate the bomb
+9. UP: Move Bomberman upward
+10. DOWN: Move Bomberman downward
+11. LEFT: Move Bomberman to the left
+12. RIGHT: Move Bomberman to the right
 
 ## Power-up Items
 
