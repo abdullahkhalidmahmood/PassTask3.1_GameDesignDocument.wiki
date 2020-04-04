@@ -81,6 +81,9 @@ In Pause Screen,
 
 # 5. Game Play 
 ## Goals
+Long term: Help Bomberman to escape from underground and return to the surface of Planet Nebula.
+
+Short term: Defeat all the enemies and advance to the next stage.
 
 ## Player Skills
 
@@ -91,6 +94,13 @@ In Pause Screen,
 ## Progression and Challenge 
 
 ## Losing
+There are 2 losing conditions:
+1.	By running out of time
+2.	By running out of lives
+
+When running out of time, faster movement enemies called Diamond will be released and if the player get killed by any of the enemies, the Bomberman will loss the live. When the player loses, image of struggling Bomberman with dead face will be shown and then it will explode.
+ When the number of lives become 0, game over screen will be displayed. Player will be prompted to key in the name and submit the highest score to the score board. After submitting that, the start panel will be loaded again, player can choose to view the score board by pressing “H” on the keyboard or start the game from stage-1 again. 
+
 
 # 6. Assets
 ## Sounds
